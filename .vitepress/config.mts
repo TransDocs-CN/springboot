@@ -8,11 +8,6 @@ export default defineConfig({
   ignoreDeadLinks: [
     /^https?:\/\/localhost(?::\d+)?\//
   ],
-  vite: {
-    ssr: {
-      noExternal: ['@tangzhangming/docs-topbar']
-    }
-  },
   themeConfig: {
     logo: 'https://spring.io/img/spring-2.svg',
     siteTitle: 'Spring Boot 中文',
