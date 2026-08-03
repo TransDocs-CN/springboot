@@ -23,4 +23,6 @@ features:
     details: 单独用一篇讲清楚 Spring Boot 怎么做模块化、为什么一个模块就是一个包，解答 PHP 开发者最大的困惑之一。
   - title: 动手优先
     details: 全文贯穿可运行的 Maven + Spring Boot 3.x + Java 17 示例代码，使用 Lombok 减少样板代码，贴近你习惯的简洁风格。
+  - title: 友情链接
+    details: 同系列文档：[Laravel 中文文档](https://laravel.tangzhangming.com)，需要复习 PHP / Laravel 概念时欢迎过去逛逛。
 ---

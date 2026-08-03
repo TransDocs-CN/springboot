@@ -161,7 +161,17 @@ export default defineConfig({
     },
 
     editLink: {
+      pattern: 'https://github.com/TransDocs-CN/springboot/edit/main/:path',
       text: '在 GitHub 上编辑此页'
+    },
+
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/TransDocs-CN/springboot' }
+    ],
+
+    footer: {
+      message: '面向 PHP / Laravel 开发者的 Spring Boot 中文文档',
+      copyright: '© 2026 Tangzhangming · 友情链接：<a href="https://laravel.tangzhangming.com" target="_blank" rel="noopener">Laravel 中文文档</a>'
     },
 
     search: {
