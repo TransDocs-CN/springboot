@@ -1,14 +1,4 @@
 :root {
-  /* 顶栏高度：让 VitePress 自带导航栏(.VPNav)让出空间 */
-  --vp-layout-top-height: 34px;
-
-  /* 共享顶栏配色 */
-  --vp-site-topbar-bg: #21262e;
-  --vp-site-topbar-border: rgba(255, 255, 255, 0.08);
-  --vp-site-topbar-fg: rgba(235, 235, 240, 0.9);
-  --vp-site-topbar-fg-muted: rgba(235, 235, 240, 0.55);
-  --vp-site-topbar-hover-bg: rgba(255, 255, 255, 0.12);
-
   /* Spring Boot 绿 */
   --vp-c-brand-1: #4f852e;
   --vp-c-brand-2: #6db33f;
@@ -28,9 +18,6 @@
 }
 
 .dark {
-  --vp-site-topbar-bg: #16181d;
-  --vp-site-topbar-border: rgba(255, 255, 255, 0.08);
-
   --vp-c-brand-1: #8dd35f;
   --vp-c-brand-2: #6db33f;
   --vp-c-brand-3: #5c9b33;
