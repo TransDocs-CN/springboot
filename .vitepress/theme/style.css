@@ -1,0 +1,35 @@
+:root {
+  /* Spring Boot 绿 */
+  --vp-c-brand-1: #4f852e;
+  --vp-c-brand-2: #6db33f;
+  --vp-c-brand-3: #6db33f;
+  --vp-c-brand-soft: rgba(109, 179, 63, 0.16);
+
+  /* 主按钮（品牌按钮）跟随绿色 */
+  --vp-button-brand-border: var(--vp-c-brand-1);
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: var(--vp-c-brand-3);
+  --vp-button-brand-hover-border: var(--vp-c-brand-2);
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #5a9a33;
+  --vp-button-brand-active-border: var(--vp-c-brand-2);
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-active-bg: #5a9a33;
+}
+
+.dark {
+  --vp-c-brand-1: #8dd35f;
+  --vp-c-brand-2: #6db33f;
+  --vp-c-brand-3: #5c9b33;
+  --vp-c-brand-soft: rgba(109, 179, 63, 0.2);
+
+  --vp-button-brand-border: var(--vp-c-brand-1);
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: var(--vp-c-brand-3);
+  --vp-button-brand-hover-border: var(--vp-c-brand-2);
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #6db33f;
+  --vp-button-brand-active-border: var(--vp-c-brand-2);
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-active-bg: #6db33f;
+}
